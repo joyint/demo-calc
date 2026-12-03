@@ -1,0 +1,11 @@
+id: CALC-BD-01-21
+title: Meine Aufgaben ⚒️
+group: status
+filter:
+  assignee:
+  - m-tuwwivgwrd
+list: false
+members:
+- m-tuwwivgwrd
+created: 2026-12-03T06:01:23.986221558Z
+created_by: m-tuwwivgwrd
