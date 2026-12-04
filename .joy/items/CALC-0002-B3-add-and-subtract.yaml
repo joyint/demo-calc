@@ -1,7 +1,7 @@
 id: CALC-0002-B3
 title: Add and subtract
 type: story
-status: new
+status: open
 priority: high
 parent: CALC-0001-C9
 deps:
@@ -13,7 +13,7 @@ capabilities:
 - review
 created_by: horst.schwarz@joydev.com
 created: 2026-07-25T15:31:48.731585175Z
-updated: 2026-07-25T15:47:50.795555972Z
+updated: 2026-12-04T05:49:28.113981146Z
 updated_by: horst.schwarz@joydev.com
 description: |-
   As a user I can type 12+7-3 and get 16. Covers chained operations and unary minus.
