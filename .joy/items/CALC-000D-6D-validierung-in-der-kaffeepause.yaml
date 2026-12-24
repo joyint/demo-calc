@@ -1,19 +1,29 @@
 id: CALC-000D-6D
+
 title: Validierung in der Kaffeepause
+
 type: task
+
 status: closed
+
 priority: medium
+
 assignees:
 - member: horst.schwarz@joydev.com
+
 milestone: CALC-MS-02-77
+
 capabilities:
 - implement
+
 effort: 2
+
 created_by: horst.schwarz@joydev.com
+
 created: 2026-07-30T06:02:21.857913668Z
-updated: 2026-07-30T06:05:15.979605356Z
-updated_by: horst.schwarz@joydev.com
+
 comments:
 - author: horst.schwarz@joydev.com
   date: 2026-07-30T06:05:15.979603716Z
   text: passt scho fürs erste
+

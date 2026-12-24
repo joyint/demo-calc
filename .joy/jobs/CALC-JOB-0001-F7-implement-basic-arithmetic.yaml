@@ -1,15 +1,25 @@
 id: CALC-JOB-0001-F7
+
 title: Implement basic arithmetic
+
 type: job
+
 status: new
+
 priority: medium
+
 capabilities:
 - jobs
+
 created_by: horst.schwarz@joydev.com
+
 created: 2026-07-25T15:31:57.832680554Z
-updated: 2026-07-25T16:03:41.003535902Z
-updated_by: horst.schwarz@joydev.com
-description: Implement a prototype for a first review of the idea.
+
+comments:
+- author: horst.schwarz@joydev.com
+  date: 2026-07-25T16:03:41.003535083Z
+  text: '@peter please approve'
+
 job:
   scope:
   - CALC-0002-B3
@@ -17,7 +27,6 @@ job:
   window:
     not_before: 2026-07-22T00:00:00Z
     deadline: 2026-07-31T00:00:00Z
-comments:
-- author: horst.schwarz@joydev.com
-  date: 2026-07-25T16:03:41.003535083Z
-  text: '@peter please approve'
+
+description: Implement a prototype for a first review of the idea.
+
